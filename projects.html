@@ -6,7 +6,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; style-src-attr 'unsafe-inline'; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Projects &amp; labs · Christopher Suarez</title>
-<meta name="description" content="Sixteen hands-on IT and cybersecurity labs by Christopher Suarez: cabling, firewalls, packet analysis, forensics, vulnerability management, incident response and compliance.">
+<meta name="description" content="Sixteen hands-on IT and cybersecurity labs by Christopher Suarez: cabling, firewalls, packet analysis, forensics, vulnerability management, incident response and compliance, plus an operations system built for a real business.">
 <meta name="theme-color" content="#0E1830">
 <link rel="canonical" href="https://christophersuarez.net/projects">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -15,7 +15,7 @@
 <meta property="og:site_name" content="Christopher Suarez">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Projects &amp; labs · Christopher Suarez">
-<meta property="og:description" content="From the cable to the code, in proof: sixteen hands-on IT and security labs.">
+<meta property="og:description" content="From the cable to the code, in proof: sixteen hands-on IT and security labs, and one system built for a real business.">
 <meta property="og:url" content="https://christophersuarez.net/projects">
 <meta property="og:image" content="https://christophersuarez.net/assets/og.png">
 <meta property="og:image:width" content="1200">
@@ -23,7 +23,7 @@
 <meta property="og:image:alt" content="From the cable to the code. Christopher Suarez, IT and cybersecurity.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Projects &amp; labs · Christopher Suarez">
-<meta name="twitter:description" content="From the cable to the code, in proof: sixteen hands-on IT and security labs.">
+<meta name="twitter:description" content="From the cable to the code, in proof: sixteen hands-on IT and security labs, and one system built for a real business.">
 <meta name="twitter:image" content="https://christophersuarez.net/assets/og.png">
 <link rel="apple-touch-icon" href="/assets/headshot.webp">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -41,6 +41,7 @@
     <li><a href="#cable"><b>01</b><span>The cable</span></a></li>
     <li><a href="#office"><b>02</b><span>The office</span></a></li>
     <li><a href="#shield"><b>03</b><span>The shield</span></a></li>
+    <li><a href="#builder"><b>04</b><span>The builder</span></a></li>
   </ol>
 </nav>
 
@@ -49,7 +50,7 @@
   <div class="wrap">
     <p class="kicker reveal">Projects &amp; labs</p>
     <h1 class="reveal" style="--d:.12s">From the cable to&nbsp;the&nbsp;code, in&nbsp;proof.</h1>
-    <p class="lead reveal" style="--d:.24s">The same chapters as my story, with the hands-on work behind each one. Sixteen labs, each told the same way: the problem, what I did, what came out of it.</p>
+    <p class="lead reveal" style="--d:.24s">The same chapters as my story, with the hands-on work behind each one. Sixteen labs, each told the same way: the problem, what I did, what came out of it. Then one system that runs a real business.</p>
     <p class="buttons reveal" style="--d:.36s">
       <a class="btn gold" href="/">Read the story</a>
       <a class="btn ghost" href="/Christopher-Suarez-Resume.pdf">Résumé</a>
@@ -107,6 +108,30 @@
       <li class="lab reveal"><p class="when">Oct 2025 · Compliance</p><h3>ISO 27001:2022 audit checklist</h3><p>An audit is only as good as its questions. I wrote an ISO 27001:2022 checklist for data security, asset management and risk assessment, with five control questions per area.</p></li>
     </ul>
     <p class="note reveal">These labs were part of the Post Graduate Program in Cybersecurity at UT Austin McCombs School of Business (conferred January 2026), plus my own practice at home.</p>
+  </div>
+</section>
+
+<section class="chapter" data-step="4" id="builder" aria-labelledby="builder-h">
+  <div class="wrap split">
+    <div class="head">
+      <p class="num reveal" aria-hidden="true">04</p>
+      <p class="kicker reveal">The builder</p>
+      <h2 id="builder-h" class="reveal">Real systems, for a real business.</h2>
+    </div>
+    <div>
+      <p class="kicker reveal">Dec 2026 · Client work</p>
+      <h3 class="reveal">Alien Water: operations system for a vending machine company</h3>
+      <p class="reveal">A company that builds water vending machines ran its orders, payments and assembly from chats. I built one internal system for its three-person team, with 8 clear steps from sale to delivery. It went live in December 2026 and costs $0 a month to host.</p>
+      <ul class="facts">
+        <li class="reveal"><span class="role">Access control:</span> three users with different permissions, enforced in the database. Only the owner can change a payment.</li>
+        <li class="reveal"><span class="role">Automation:</span> phone alerts every morning and a backup every night, kept for 35 days.</li>
+        <li class="reveal"><span class="role">Devices:</span> one command builds a machine's ESP32 firmware, loads it and publishes it for remote updates.</li>
+        <li class="reveal"><span class="role">Mobile:</span> an app for machine owners, on Android and as a web app on iPhone.</li>
+        <li class="reveal"><span class="role">In testing:</span> new firmware that installs only signed updates.</li>
+      </ul>
+      <p class="muted reveal">Cloudflare Workers · Supabase · ESP32 · Android · Bash · Python</p>
+      <p class="reveal"><a class="arrow" href="https://techvesolutions.com/case-alienwater" rel="noopener">Read the full case study</a></p>
+    </div>
   </div>
 </section>
 

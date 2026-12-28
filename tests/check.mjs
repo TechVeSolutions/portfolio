@@ -30,10 +30,11 @@ check('cname-intact', ['christophersuarez.net\n', 'christophersuarez.net'].inclu
 const tracked = execSync('git ls-files').toString().split('\n');
 check('no-copy-md-shipped', !tracked.includes('copy.md') && !tracked.includes('resume.html'));
 
-// Projects page (2026-11-25): personal labs only, same CSP, linked from the story and the sitemap.
+// Projects page (2026-11-25): personal labs, plus the Alien Water client case (owner, 2026-12-28), same CSP, linked from the story and the sitemap.
 check('projects-page', proj !== '' && (proj.match(/<h1[\s>]/g) || []).length === 1);
 check('projects-16-labs', (proj.match(/<li class="lab/g) || []).length === 16);
 check('projects-csp', proj.includes(html.match(/<meta http-equiv="Content-Security-Policy"[^>]*>/)[0]));
+check('projects-client-case', proj.includes('id="builder"') && proj.includes('href="https://techvesolutions.com/case-alienwater"'));
 check('projects-canonical', proj.includes('<link rel="canonical" href="https://christophersuarez.net/projects">'));
 check('projects-personal-only', !/Cobrao|Saires|TechVe Solutions takes/i.test(proj.replace(/<footer[\s\S]*$/, '')));
 check('projects-linked', html.includes('href="/projects"'));
